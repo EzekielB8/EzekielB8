@@ -1,16 +1,21 @@
-# Hi, I'm Ezekiel 👋
+# Hi, I'm Ezekiel
 
-CS student at Georgia State, learning by building real products.
+I'm a computer science student at Georgia State, graduating in May 2027 and looking for **product management** roles. I like working out what people need, then building enough of it to find out if I'm right.
 
-## What I'm building
-**Disciple** is a social Bible-reading app. Friends join a "bubble," read the same passage each day, unlock each other's takes after reading, and keep a shared streak going. I'm treating it as both a real product and a PM + engineering portfolio piece: user research, a PRD, success metrics, and shipped code.
+**[Portfolio with working demos](https://ezekielb8.github.io)** · [Résumé](https://ezekielb8.github.io/resume/Ezekiel-Babara-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ezekiel-babara-624560281/) · [Email](mailto:ezekielbabara8@gmail.com)
 
-## Stack
-React Native (Expo) · Supabase (Postgres, Auth, row-level security) · JavaScript · REST APIs
+## Selected work
 
-## Projects
-- **[finance-tracker-api](https://github.com/EzekielB8/finance-tracker-api)**: REST API for tracking personal finances
-- **Disciple**: social Bible-reading app (in development)
+| Project | The product | My part |
+|---|---|---|
+| **[Disciple](https://ezekielb8.github.io)** | A social Bible-reading app. Friends read the same passage each day, and unlock each other's takes once they've read. | Solo. I set the north star metric (Weekly Active Readers), named the riskiest assumption, and built the MVP to test it. |
+| **[Wardrobe Maker](https://github.com/SWE-Fall-2027-Team-10/wardrobe-helper)** | A mobile app for cataloging clothes, building outfits and finding new pieces. | Team of 5. I built Store Search and the Community feed, from screen to API to tests. |
+| **[LinkedUp](https://github.com/angelandrade1/AI_Hangout_Planner)** | An AI that plans the hangout for a friend group. | Team of 4, 12-hour hackathon. I shaped the user flow in Figma, integrated Gemini and presented the demo. |
+| **[Finance Tracker](https://github.com/EzekielB8/finance-tracker-api)** | Log income and spending, then see each month at a glance. | Solo. Python API, dashboard and automated tests. |
 
-## Currently
-Learning product management and software engineering side by side, and looking for internship opportunities.
+## Right now
+
+- Supporting tax software at Wolters Kluwer, where I turn recurring customer issues into product feedback
+- Planning reader interviews and a one-page PRD for Disciple's next release
+
+**Tools I use:** Figma, SQL, Python, TypeScript, React Native, Supabase
