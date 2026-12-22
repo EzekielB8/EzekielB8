@@ -2,7 +2,7 @@
 
 I'm a computer science student at Georgia State, graduating in May 2027 and looking for **product management** roles. I like working out what people need, then building enough of it to find out if I'm right.
 
-**[Portfolio with working demos](https://ezekielb8.github.io)** · [Résumé](https://ezekielb8.github.io/resume/Ezekiel-Babara-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ezekiel-babara-624560281/) · [Email](mailto:ezekielbabara8@gmail.com)
+**[Portfolio with interactive demos](https://ezekielb8.github.io)** · [Résumé](https://ezekielb8.github.io/resume/Ezekiel-Babara-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ezekiel-babara-624560281/) · [Email](mailto:ezekielbabara8@gmail.com)
 
 ## Selected work
 
